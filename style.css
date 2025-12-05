@@ -1,0 +1,1140 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.navbox {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 25px;
+    display: flex;
+    background-color: rgb(52, 50, 50);
+    align-items: center;
+}
+
+.box1 {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.box1 ul {
+    display: flex;
+    gap: 18px;
+    margin: 0;
+}
+
+.box2 {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.box1 li {
+    list-style: none;
+}
+
+.box1 a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.box2 h2 {
+    color: white;
+    margin: 0;
+}
+
+.box1 select {
+    background-color: rgb(52, 50, 50);
+    color: white;
+    font-size: 13px;
+    padding: 3px;
+    border-radius: 15px;
+}
+
+.box2 select {
+    background-color: rgb(52, 50, 50);
+    color: white;
+    font-size: 13px;
+    padding: 3px;
+    border-radius: 15px;
+    height: 30px;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    height: 100px;
+    padding: 10px;
+    gap: 60px;
+    width: 100%;
+    align-items: center;
+    position: sticky;
+    top: 0.000001px;
+    background-color: white;
+    z-index: 2;
+}
+
+nav h3 {
+    font-size: 35px;
+    color: black;
+    font-weight: 700;
+}
+
+.search2,
+.search {
+    display: flex;
+    height: 40px;
+}
+
+.search input {
+    background-color: white;
+    border: 2px solid rgba(255, 213, 0, 0.898);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    padding: 8px;
+    width: 610px;
+    height: 40px;
+    outline: none;
+    margin: 0;
+}
+
+.search button {
+    background-color: rgba(255, 213, 0, 0.898);
+    border: 2px solid rgba(255, 213, 0, 0.898);
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 8px;
+    width: 40px;
+    height: 40px;
+    color: black;
+}
+
+.search button i {
+    color: black;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    text-align: center;
+}
+
+.item span {
+    display: block;
+    gap: 15px;
+    font-size: 18px;
+    align-items: center;
+}
+
+.item {
+    position: relative;
+}
+.item a{
+    font-size: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    align-items: center;
+}
+
+.footer_header {
+    padding: 20px 20px;
+    box-shadow: 0px 2px 2px 0px rgb(230, 229, 229);
+}
+
+.footer_header li {
+    list-style: none;
+}
+
+.footer_header a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+
+nav i {
+    color: rgba(255, 213, 0, 0.898);
+}
+
+.Katalog {
+    background-color: rgba(255, 213, 0, 0.898);
+    border: 2px solid rgba(255, 213, 0, 0.898);
+    border-radius: 10px;
+    padding: 15px;
+    align-items: center;
+    display: flex;
+    font-size: 17px;
+    font-weight: 600;
+    height: 40px;
+    gap: 5px;
+    color: black;
+}
+
+.Katalog i {
+    color: black;
+}
+
+.Cards {
+    background-color: rgb(205, 204, 204);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 15px 20px;
+    justify-content: center;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 8px;
+    height: auto;
+}
+
+.card {
+    width: 350px;
+    height: 350px;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    color: black;
+    overflow: hidden;
+}
+
+.Carusel {
+    margin: 30px auto;
+    width: 75%;
+    justify-content: center;
+}
+
+.carousel-inner {
+    border-radius: 20px;
+}
+
+.nav_container {
+    align-items: center;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    justify-content: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.card {
+    background: white;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    transition: 0.4s ease;
+    position: relative;
+    cursor: pointer;
+    width: 300px;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+/* .card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 30px;
+    padding: 2px;
+    opacity: 0;
+    transition: 0.4s ease;
+    mask-composite: exclude;
+} */
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: 0.3s ease;
+}
+
+.card h3 {
+    color: black;
+    font-size: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    padding: 15px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card .body {
+    padding: 15px;
+}
+
+.card h2 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+    color: #333;
+}
+
+.card p {
+    margin: 5px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.card i {
+    margin: 5px 0;
+    color: #888;
+    font-style: normal;
+}
+.card button {
+    background-color: rgb(255, 213, 0);
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 15px;
+    font-weight: 600;
+
+    /* важно! кнопка кликается */
+    pointer-events: auto;
+    z-index: 10;
+}
+
+.card button:hover {
+    background-color: black;
+    color: white;
+    transform: scale(1.05);
+}
+.card {
+    position: relative;
+    overflow: visible !important;
+    /* чтобы elementos не прятались */
+}
+.card mark {
+    display: inline-block;
+    margin-top: 8px;
+    background-color: #ffd700;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    color: #000;
+}
+
+.card img {
+    width: 100px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+footer {
+    padding: 20px 30px;
+    color: white;
+    background-color: rgb(52, 50, 50);
+    text-align: left;
+}
+
+.box20 {
+    text-align: left !important;
+    justify-content: start;
+}
+
+.box20 p {
+    text-align: left;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.box5 span {
+    color: white;
+    font-weight: 300;
+    font-size: 18;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+    justify-content: space-around;
+}
+
+.menu h4 {
+    margin-bottom: 5px;
+}
+
+.Sign {
+    height: auto;
+}
+
+.section5 {
+    display: flex;
+    width: 100%;
+    height: 450px;
+    gap: 50px;
+    color: white;
+}
+
+.box20 span {
+    color: white;
+}
+
+.box3 h3 {
+    font-size: 20px;
+}
+
+footer p {
+    color: gray;
+    text-align: center;
+}
+
+.card button {
+    background-color: rgb(218, 215, 215);
+    border: none;
+    border-radius: 5px;
+    padding: 2px 7px;
+    z-index: 0;
+}
+
+.card div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+
+.name {
+    display: none;
+}
+
+
+/* -------- Overlay -------- */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    /* чуть меньше корзины, если нужно выше, поставь 1100 */
+    backdrop-filter: blur(6px);
+}
+
+/* -------- Form Container (стиль как cardlistWrapper) -------- */
+.form_div {
+    width: 85%;
+    max-width: 1200px;
+    height: 500px;
+    padding: 48px;
+    border-radius: 20px;
+
+    background: white;
+    border: 3px solid rgba(255, 213, 0, 0.9);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow-y: auto;
+
+    animation: fadeIn 0.3s ease;
+    color: black;
+}
+
+/* -------- Close Button (как корзина) -------- */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background: rgba(255, 213, 0, 1);
+    border: none;
+    color: black;
+    font-size: 22px;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.close-btn:hover {
+    background: black;
+    color: white;
+}
+
+/* -------- Inputs & Textarea -------- */
+.formMessage textarea,
+.formMessage input {
+    width: 100%;
+    height: 80px;
+    padding: 15px;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 213, 0, 0.9);
+    outline: none;
+    font-size: 16px;
+    background: #fff;
+    color: black;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.formMessage textarea{
+    height: 120px !important;
+}
+
+/* -------- Buttons -------- */
+#send-btn,
+#Kirish-btn {
+    padding: 15px 25px;
+    font-size: 18px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    background: rgba(255, 213, 0, 0.9);
+    color: black;
+    transition: 0.3s;
+    display: block;
+    margin: 0 auto;
+}
+
+#send-btn:hover,
+#Kirish-btn:hover {
+    background: black;
+    color: white;
+}
+
+/* -------- Placeholder -------- */
+::placeholder {
+    color: gray;
+}
+
+/* -------- Анимация как в корзине -------- */
+@keyframes fadeIn {
+    from {
+        transform: translate(-50%, -15px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+}
+
+.cartlength {
+    padding: 1px 8px;
+    background-color: rgba(255, 213, 0, 0.898);
+    color: black;
+    position: absolute;
+    top: -12px;
+    right: 10px;
+    border-radius: 100%;
+    border: none;
+}
+
+/* .cardlistWrapper {
+    width: 95%;
+    height: 850px;
+    padding: 50px;
+    overflow: auto;
+    border-radius: 10px;
+    /* margin: 0 auto; */
+
+    /* background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+    position: absolute;
+    top: 50px;
+    display: none;
+    left: 50px;
+    animation: fadeIn 0.3s ease;
+    z-index: 10;
+    color: black;
+}
+
+.close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    background: rgba(125, 125, 125, 0.2);
+    color: black;
+    border: none;
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+
+    border-radius: 10%;
+    cursor: pointer;
+    transition: 0.25s;
+    align-items: center;
+    z-index: 1000;
+} */
+
+.cardlistWrapper {
+    width: 90%;
+    /* max-width: 1200px; */
+    height: 830px;
+    padding: 40px;
+    overflow-y: auto;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.85);
+        /* полупрозрачный фон для blur */
+    /* backdrop-filter: blur(1lpx); */
+        border: 3px solid rgba(255, 213, 0, 0.9);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    background: white;
+    border: 3px solid rgba(255, 213, 0, 0.9);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    position: fixed;
+    top: 75px;
+    left: 50%;
+    transform: translate(-50%,-15px);
+
+    display: none;
+    /* animation: fadeIn 0.3s ease; */
+
+    z-index: 1000;
+}
+.close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    background: rgba(255, 213, 0, 1);
+    border: none;
+    color: black;
+    font-size: 22px;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.close:hover {
+    background: black;
+    color: white;
+}
+.cardlist {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+.cardlistWrapper.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate(-50%, 0);
+    display: block !important;
+}
+.box_card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px 20px;
+
+    border: 2px solid rgba(255, 213, 0, 0.9);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.box_card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.box_card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 213, 0, 1);
+}
+.box_card h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.box_card p {
+    margin: 0;
+    color: gray;
+}
+
+.box_card i {
+    font-style: normal;
+    color: #555;
+}
+.box_card div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+.box_card mark {
+    background: rgba(255, 213, 0, 1);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: black;
+    font-size: 18px;
+}
+.delete {
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete:hover {
+    background: red;
+}
+.Buyurtma {
+    width: 200px;
+    margin: 25px auto 0 auto;
+    padding: 15px;
+
+    background: rgba(255, 213, 0, 1);
+    border: none;
+    border-radius: 10px;
+
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+
+    cursor: pointer;
+    display: block;
+    transition: 0.3s;
+    outline: none;
+}
+
+.Buyurtma:hover {
+    background: black;
+    color: white;
+}
+@keyframes fadeIn {
+    from {
+        transform: translate(-50%, -15px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes fadeIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+
+
+.cardlistWrapper2 {
+    width: 90%;
+    /* max-width: 1200px; */
+    height: 830px;
+    padding: 40px;
+    overflow-y: auto;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.85);
+        /* полупрозрачный фон для blur */
+        border: 3px solid rgba(255, 213, 0, 0.9);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    background: white;
+    border: 3px solid rgba(255, 213, 0, 0.9);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+    position: fixed;
+    top: 75px;
+    left: 50%;
+    transform: translate(-50%, -15px);
+
+    display: none;
+    /* animation: fadeIn 0.3s ease; */
+
+    z-index: 1000;
+}
+
+.close2 {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    background: rgba(255, 213, 0, 1);
+    border: none;
+    color: black;
+    font-size: 22px;
+
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.close2:hover {
+    background: black;
+    color: white;
+}
+
+.cardlist2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+
+.cardlistWrapper2 .active2 {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate(-50%, 0);
+}
+
+.box_card2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px 20px;
+
+    border: 2px solid rgba(255, 213, 0, 0.9);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s;
+}
+
+.box_card2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.box_card2 img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 213, 0, 1);
+}
+
+.box_card2 h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.box_card2 p {
+    margin: 0;
+    color: gray;
+}
+
+.box_card2 i {
+    font-style: normal;
+    color: #555;
+}
+
+.box_card2 div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.box_card2 mark {
+    background: rgba(255, 213, 0, 1);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: black;
+    font-size: 18px;
+}
+
+.delete2 {
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete2:hover {
+    background: red;
+}
+
+
+
+@keyframes fadeIn {
+    from {
+        transform: translate(-50%, -10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translate(-50%, 0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes fadeIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+#Cardlength {
+    padding: 1px 8px;
+    background-color: rgba(255, 213, 0, 0.898);
+    color: black;
+    position: absolute;
+    top: -12px;
+    right: 10px;
+    border-radius: 100%;
+    border: none;
+}
+
+
+
+
+
+
+
+
+@media(max-width:992px) {
+    * {
+        flex-wrap: wrap;
+        width: auto;
+        height: auto;
+    }
+
+    .footer_header {
+        display: none;
+    }
+
+    .navbox ul {
+        display: none;
+    }
+
+    .Katalog {
+        display: none;
+    }
+
+    nav {
+        height: auto;
+        padding: 10px;
+    }
+
+    nav h3 {
+        font-size: 30px;
+    }
+
+    .search input {
+        width: 400px;
+        height: auto;
+    }
+
+    .search button {
+        width: auto;
+        height: auto;
+    }
+
+    .menu {
+        width: auto;
+        height: auto;
+        align-items: center;
+    }
+
+    .card {
+        width: 300px;
+    }
+
+    .menu h4 {
+        margin: 0;
+    }
+
+
+    .carousel-item img {
+        width: 100%;
+    }
+}
+
+@media(max-width:768px) {
+    .Katalog {
+        display: inline-block;
+        align-items: center;
+    }
+
+    nav {
+        justify-content: space-around;
+    }
+
+    .search input {
+        display: block;
+        width: auto;
+    }
+
+    .Katalog {
+        padding: 5px;
+    }
+    .cardlistWrapper{
+        height: auto;
+    }
+    .cardlistWrapper2 {
+        height: auto;
+    }
+}
+
+@media(max-width:480px) {
+    .box2 h2 {
+        display: none;
+    }
+
+    .navbox {
+        background-color: white;
+        justify-content: space-between;
+    }
+
+    .Katalog {
+        padding: 5px;
+        display: none;
+    }
+
+    .nav_container {
+        display: flex;
+    }
+
+    .Carusel {
+        width: 90%;
+    }
+
+    .Cards {
+        width: 100%;
+        padding: 10px 5px;
+    }
+
+    .name {
+        display: block;
+        font-size: 25px;
+        font-weight: 700;
+    }
+
+    nav h3 {
+        display: none;
+    }
+
+
+    .search {
+        width: 100%;
+        height: auto;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: space-around;
+        margin-top: -40px;
+    }
+
+    .search input {
+        width: 90%;
+    }
+
+    .search button {
+        width: 10%;
+    }
+}
